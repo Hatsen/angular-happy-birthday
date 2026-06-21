@@ -1,0 +1,9 @@
+@if (visible) {
+<div class="celebration-overlay">
+    <div class="birthday-message">
+        🎂 Happy Birthday {{ firstName }}! 🎂
+    </div>
+    <div class="particle" *ngFor="let p of particles" [style.left.%]="p.x" [style.font-size.px]="p.size"
+        [style.animation-delay.ms]="p.delay" [style.animation-duration.ms]="p.duration">{{ p.emoji }}</div>
+</div>
+}
